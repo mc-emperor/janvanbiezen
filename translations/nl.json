@@ -1,0 +1,364 @@
+{
+  "nav": {
+    "label": "Jan van Biezen",
+    "home": "Home",
+    "biography": "Jan van Biezen",
+    "articles": "Artikelen",
+    "icons": "Griekse Iconen",
+    "gloria": "Morgenhymne Gloria",
+    "contact": "Contact"
+  },
+  "breadcrumbs": {
+    "icons": "Griekse Iconen",
+    "deesis_icons": "Iconen van de Deësis",
+    "despotic_icons": "Despotische Iconen",
+    "dodekaorton_icons": "Iconen van het Dodekaorton",
+    "other_icons": "Overige Iconen"
+  },
+  "ui": {
+    "backToTop": "Terug naar boven",
+    "footer": "Jan van Biezen 2007–2021",
+    "audioBrowserFallback": "Installeer een nieuwere versie van je browser als je deze audio wilt beluisteren."
+  },
+  "header": {
+    "title": "Ritme, Metrum en Tempo in Oude Muziek"
+  },
+  "meta": {
+    "index": "Een verzameling artikelen van Jan van Biezen over ritme, metrum en tempo in oude muziek, waaronder Byzantijnse hymnen, gregoriaans en Bachs orgelwerken.",
+    "articles": "Overzicht van artikelen over ritme, metrum en tempo in oude muziek door Jan van Biezen, van Byzantijnse hymnen tot Bachs orgelwerken.",
+    "icons": "Grieks-orthodoxe iconen geschilderd door Jan van Biezen naar Byzantijnse voorbeelden, waaronder Deësis-, Despotische en Dodekaorton-iconen.",
+    "biography": "Biografie en publicaties van Jan van Biezen (1927-2021), Nederlands musicoloog gespecialiseerd in Byzantijnse en Latijnse hymnen, Geneefse psalmen en Nederlandse orgelgeschiedenis.",
+    "gloria": "Het Gloria (Morgenhymne) in zijn oorspronkelijke vorm uit de Codex Alexandrinus, 5de eeuw, met muziek van Jan van Biezen.",
+    "contact": "Contactinformatie voor vragen over het onderzoek van Jan van Biezen naar oude muziek en ritme.",
+    "introduction": "Inleiding tot het onderzoek van Jan van Biezen naar ritme, metrum en tempo in oude muziek, van Byzantijnse kanons tot Bachs orgelwerken.",
+    "byzantinemusic": "Het ritme van Byzantijnse hymnen: analyse van kanons en stichera in midden-Byzantijnse notatie, met onthulling van hun binaire metrumstructuur.",
+    "officium": "Het ritme van officiumantifonen in relatie tot Byzantijnse stichera, gebaseerd op mensurale interpretatie van Codex Hartker neumen.",
+    "gregorian": "Het ritme van het gregoriaans: toonproductie, ornamenten en mensurale interpretatie voorbij de semiologische benadering.",
+    "latinhymn": "Het ritme van Latijnse hymnen: van Ambrosiaanse metrische hymnen tot later binair ritme, met analyse van melodische ornamenten en overgangen.",
+    "gruuthuse": "Het ritme van liederen uit het Gruuthuse-handschrift: analyse van streepnotatie die regelmatigheden onthult in 14de-eeuwse Nederlandse melodieën.",
+    "genevanpsalm": "Het ritme van Geneefse psalmmelodieën: statistische analyse van 16de-eeuwse calvinistische psalter ritmische patronen en versstructuur.",
+    "reformation": "Het tempo van reformatorische kerkliederen: ontwikkeling van mensurale notatie van 1300-1600 en tempo-analyse van Lutherse en Geneefse melodieën.",
+    "frenchbarok": "Het tempo van Franse barokdansen: analyse van L'Affilard en Pajot gegevens voor Courante, Sarabande, Menuet, Gigue en andere dansen.",
+    "18century": "Tempo in de eerste helft van de 18de eeuw, in het bijzonder in de orgelwerken van Johann Sebastian Bach: maatsoorten en tempo giusto.",
+    "deesis_icons": "Iconen van de Deësis geschilderd door Jan van Biezen, waaronder Christus Pantokrator, Maria en de Aartsengelen Michaël en Gabriël.",
+    "despotic_icons": "Despotische iconen geschilderd door Jan van Biezen, met Christus Pantokrator en de Maagd Hodegetria naar Byzantijnse meesters.",
+    "dodekaorton_icons": "Iconen van het Dodekaorton (Twaalf Grote Feesten) geschilderd door Jan van Biezen, van de Annunciatie tot de Koimesis, naar Theophanes de Kretenzer.",
+    "other_icons": "Diverse iconen geschilderd door Jan van Biezen, waaronder heiligen, profeten en de Heilige Drie-eenheid naar Byzantijnse en Kretenzische School meesters.",
+    "404": "Pagina niet gevonden - Jan van Biezens onderzoek naar ritme, metrum en tempo in oude muziek."
+  },
+  "titles": {
+    "index": "Een verzameling artikelen van Jan van Biezen",
+    "articles": "Artikeloverzicht",
+    "icons": "Iconen van Jan van Biezen",
+    "biography": "Biografie en Publicaties",
+    "gloria": "Morgenhymne/Gloria",
+    "contact": "Contact",
+    "introduction": "Inleiding",
+    "byzantinemusic": "1. Het ritme van Byzantijnse hymnen",
+    "officium": "2. Het ritme van officiumantifonen",
+    "gregorian": "3. Het ritme van het gregoriaans",
+    "latinhymn": "4. Het ritme van Latijnse hymnen",
+    "gruuthuse": "5. Het ritme van liederen uit het Gruuthuse-handschrift",
+    "genevanpsalm": "6. Het ritme van Geneefse psalmen",
+    "reformation": "7. Het tempo van reformatorische kerkliederen, gerelateerd aan de tempi van polyfone muziek in mensurale notatie",
+    "frenchbarok": "8. Het tempo van Franse barokdansen",
+    "18century": "9. Het tempo in de eerste helft van de 18de eeuw, in het bijzonder in de orgelwerken van Johann Sebastian Bach",
+    "deesis_icons": "Iconen van de Deësis",
+    "despotic_icons": "Despotische Iconen",
+    "dodekaorton_icons": "Iconen van het Dodekaorton",
+    "other_icons": "Overige Iconen",
+    "404": "Pagina Niet Gevonden"
+  },
+  "content": {
+    "index": {
+      "card1": "De toren van de Dorpskerk te Wassenaar, een kerk die mij sinds mijn kindertijd dierbaar is. Mijn interesse en activiteiten in kerkmuziek en kerkorgels zijn daar begonnen.",
+      "card2": "Een paaslied uit de 7de eeuw op een melodie van een hymne van Ambrosius. In het 'Liedboek voor de Kerken', bij welks totstandkoming ik nauw betrokken was, heb ik geprobeerd de oude melodieën zoveel mogelijk in hun oorspronkelijke vorm te herstellen.",
+      "card3": "De opening van de 'Gouden Kanon' van Johannes Damascenus. Dit paaslied speelde een belangrijke rol bij mijn ontdekking van het ritme van Byzantijnse hymnen.",
+      "card4": "De 'Anastasis', de paasicoon van de Oosterse Kerk, door mij geschilderd naar Griekse voorbeelden. Christus bevrijdt Adam uit de Hades, het rijk van de doden.",
+      "card5": "Het koororgel gemaakt door Jan van Covelens in 1511 in de Grote Kerk te Alkmaar. Tijdens mijn onderzoek naar de Nederlandse orgels uit de renaissance en barok heb ik de ontdekking gedaan dat Jan van Covelens moet worden gezien als de eigenlijke grondlegger van de Nederlandse orgelbouw.",
+      "card6": "De zogenaamde 'Weckmeisterische Temperatur', een van de meest briljante welgetempereerde stemmethoden uit de barok. In mijn diagrammen geven de getallen de afwijking van zuivere kwinten en tertsen aan, gemeten in een twaalfde van een Pythagoreïsch komma."
+    },
+    "articles": {
+      "introLabel": "A.",
+      "introTitle": "Inleiding",
+      "article1Label": "1.",
+      "article1Title": "Het ritme van Byzantijnse hymnen",
+      "article2Label": "2.",
+      "article2Title": "Het ritme van officiumantifonen",
+      "article3Label": "3.",
+      "article3Title": "Het ritme van het gregoriaans",
+      "article4Label": "4.",
+      "article4Title": "Het ritme van Latijnse hymnen",
+      "article5Label": "5.",
+      "article5Title": "Het ritme van liederen uit het Gruuthuse-handschrift",
+      "article6Label": "6.",
+      "article6Title": "Het ritme van Geneefse psalmen",
+      "article7Label": "7.",
+      "article7Title": "Het tempo van reformatorische kerkliederen",
+      "article8Label": "8.",
+      "article8Title": "Het tempo van Franse barokdansen",
+      "article9Label": "9.",
+      "article9Title": "Tempo in de eerste helft van de 18de eeuw, in het bijzonder in de orgelwerken van Johann Sebastian Bach"
+    },
+    "icons": {
+      "despotic": "Despotische iconen",
+      "dodekaorton": "Iconen van het Dodekaorton",
+      "deesis": "Iconen van de Deësis",
+      "other": "Overige iconen"
+    },
+    "biography": {
+      "intro": "(ontleend aan het artikel 'Biezen, Jan van', geschreven door Joost van Gemert, in de tweede editie van <em>The New Grove Dictionary of Music and Musicians</em>, deel 3, p. 562).",
+      "bio1": "Jan van Biezen (<em>geb.</em> Wassenaar, 22 april 1927 - <em>gest.</em> Wassenaar, 24 juli 2021). Nederlands musicoloog. Hij studeerde wiskunde aan de Universiteit Leiden (doctoraal 1954) en orgel bij Adriaan Engels; hij was leraar op een middelbare school (1954-72) en organist en koorleider van de Nederlands Hervormde Kerk in Wassenaar (1954-97). Hij promoveerde aan de Universiteit Utrecht in 1968, met een proefschrift over midden-Byzantijnse kanon-notatie. Hij doceerde musicologie aan de Universiteiten van Leiden (1970-89) en Utrecht (1971-88) en was vicevoorzitter van de Vereniging voor Nederlandse Muziekgeschiedenis (1975-9).",
+      "bio2": "Van Biezens onderzoek betreft vooral aspecten van tempo en ritme (met name in Byzantijnse en Latijnse hymnen, Geneefse psalmen, reformatorische kerkliederen en 15de-eeuwse 'streepnotatie'), stemming en temperatuur, en Nederlandse orgelgeschiedenis. Hij speelde een sleutelrol bij de totstandkoming van het <em>Liedboek voor de Kerken</em>, de verzameling psalmen en gezangen die sinds de publicatie in 1973 in de meeste Nederlandse hervormde kerken wordt gebruikt. Hij was betrokken bij de restauratie van verschillende belangrijke orgels in Nederland en schreef een standaardwerk over het Nederlandse orgel van de 15de tot de 18de eeuw (1995). Hij verzorgde ook wetenschappelijke edities van Nederlandse muziek uit de 15de, 16de en 17de eeuw.",
+      "writingsTitle": "Geschriften",
+      "editionsTitle": "Edities"
+    },
+    "contact": {
+      "intro": "Voor vragen of opmerkingen over de artikelen en het onderzoek van Jan van Biezen kunt u contact opnemen:"
+    },
+    "404": {
+      "message": "De pagina die u zoekt bestaat niet of is verplaatst.",
+      "suggestion": "U kunt terug naar de <a href=\"index.html\">homepage</a> of de <a href=\"articles.html\">artikelen</a> bekijken."
+    },
+    "gloria": {
+      "credits": {
+        "text": "tekst: Codex Alexandrinus, 5de eeuw",
+        "music": "muziek: Jan van Biezen, 2019",
+        "voice": "zang: Margo van Biezen",
+        "organ": "orgel: Gerrie Meijers"
+      }
+    },
+    "introduction": {
+      "p1": "De artikelen die ik de afgelopen vijftig jaar heb geschreven behandelen vrijwel zonder uitzondering aspecten van ritme, metrum en tempo in diverse soorten muziek, van vroege kerkelijke gezangen tot en met de orgelwerken van Johann Sebastian Bach. Het is op dit gebied dat ik de meeste ontdekkingen heb gedaan en heb kunnen bijdragen aan de vooruitgang van de muziekwetenschap.",
+      "p2": "Mijn belangrijkste ontdekking was dat de Byzantijnse kanons en stichera in principe een binair metrum hadden. Dat feit was tot dan toe versluierd door een onjuiste interpretatie van het ritme van de verschillende neumen door vooraanstaande byzantinologen. Ik ontdekte dit toen ik de notatie bestudeerde van de beroemde Verrijzeniskanon van Johannes Damascenus uit ca. 1150, gevonden in codex 470 van het Iviron-klooster op de berg Athos. De resultaten van deze ontdekking werden geformuleerd in een samenhangende theorie in mijn proefschrift van 1968.",
+      "p3": "Een verwante ontdekking was dat een consequente ritmische interpretatie van de neumen in de zogenaamde codex Hartker van ca. 1000 laat zien dat bepaalde groepen officiumantifonen voldoen aan dezelfde metrische regels als de Byzantijnse stichera, een verwant genre: dezelfde regel bleek geldig voor de keuze van de lange of korte waarde van de accentdragende lettergrepen. Dit is naar mijn mening een overtuigend bewijs van het feit dat de officiumantifonen oorspronkelijk ook 'mensuraal' waren, d.w.z. dat ze lange en korte nootwaarden hadden in diverse categorieën.",
+      "p4": "Het lijkt dan redelijk dat dit ook geldt voor de meer melismatische antifonen en responsoria van de mis. Het was inderdaad mogelijk om een consistente theorie te formuleren voor het ritme van deze gezangen, gebaseerd op de notaties van St. Gallen en Laon van de 9de tot het begin van de 11de eeuw, met als essentiële aanvulling de notatie van Nonantola op de vier bewaard gebleven folio's uit de 10de eeuw.",
+      "p5": "Een derde ontdekking was dat er een zekere regelmaat bestaat in de streepnotatie in het Gruuthuse-handschrift uit het laatste kwart van de 14de eeuw. Dat betekende dat de gebruikelijke metrisch willekeurige transcripties van de melodieën niet correct konden zijn. De ontdekte regelmaat is essentieel voor het benaderen van de oorspronkelijke vorm van de melodieën.",
+      "p6": "Mijn eerste artikel op het gebied van ritme en metrum betrof de 16de-eeuwse Geneefse psalmmelodieën. Voor de geplande Nederlandse berijmde vertaling van de psalmen die op deze melodieën moest worden gezongen, leek het nuttig om hun oppervlakkig nogal onregelmatige ritme te bestuderen. Ik ontdekte dat er bepaalde normen zijn, mits men ongeveer tien melodielijnen in dit grote corpus van hymnen uitzondert. Ik kon de oorzaak van de ritmische afwijking van deze uitzonderingen verduidelijken en wees de dichters van de nieuwe berijming erop dat ze er goed aan zouden doen hiermee rekening te houden, om geweld aan woord-toonverhoudingen te voorkomen.",
+      "p7": "Mijn werkwijze is waarschijnlijk sterk beïnvloed door mijn wiskundige achtergrond. Ik probeer het maximum te bereiken met minimale middelen en het eenvoudigst mogelijke bewijs voor iets te vinden. Mijn theorieën zijn gewoonlijk gebaseerd op bepaalde significante feiten, op bepaalde regelmatigheden die niet toevallig kunnen zijn. Ik hecht grote waarde aan de objectiviteit van de feiten. Een goede theorie wordt gekenmerkt door eenvoud en samenhang, uniformiteit en consistentie. In muzikale zaken is het belangrijk om eerst naar het grote geheel te kijken en pas later aandacht te besteden aan de details. Natuurlijk speelt de praktijk een belangrijke rol: een relevante theorie is alleen aanvaardbaar als ze leidt tot overtuigende muzikale structuren.",
+      "p8": "De herontdekking van het oorspronkelijke ritme en metrum van Byzantijnse muziek en gregoriaans was voor mij niet alleen een kwestie van pure wetenschap: ik ben ervan overtuigd dat de expressiviteit, de zin en de schoonheid van deze hymnen pas optimaal worden onthuld wanneer we terugkeren naar de oorspronkelijke vorm van de melodieën. Ik zou niets liever willen dan dit in de praktijk gerealiseerd zien. Daarom noteerde ik in mijn proefschrift de wens dat deze studie zou leiden tot een terugkeer van de Byzantijnse melodieën daar waar ze thuishoren, in de Griekse kerk, in hun complete en onvervalste schoonheid. En voor het gregoriaans konden mijn zangers en ik, gedurende de zeven jaar dat ik een schola leidde, in de praktijk ervaren hoe een meer 'authentieke' manier van zingen de verbinding tussen tekst en melodie verbetert.",
+      "p9": "Mijn studie van het tempo van de reformatorische kerkliederen moet ook in dit licht worden gezien. Het was mijn doel als muzikaal redacteur van het <em>Liedboek voor de Kerken</em> om de oude melodieën zoveel mogelijk van hun oorspronkelijke glans terug te geven en een notatie te vinden die het mogelijk maakte hun verschillende tempi te zien. Ik schreef in een feestbundel voor de liedpoëet en liedvertaler Jan Wit: 'Laten we een Geneefse psalmmelodie zingen als in Calvijns tijd, een Luthers lied als in het 16de-eeuwse Wittenberg, een melodie van Crüger als een 17de-eeuws becijferd-baslied en een Engels gezang of een melodie van Bastiaans als gebruikelijk was in de vorige [d.w.z. de 19de] eeuw'.",
+      "p10": "De toegevoegde waarde die een terugkeer naar historisch geïnformeerde uitvoeringspraktijk biedt, is echter niet beperkt tot gemeentezang, maar kan in alle muziek worden waargenomen. Daarom werkte ik ook enthousiast mee aan de 'oude muziek' beweging. Mijn studie van het tempo van barokmuziek is een resultaat van dit enthousiasme. Helaas is dit onderwerp nog steeds actueel. Het begrip van een norm die in die tijd werd geaccepteerd, een 'tempo ordinario' waarvan langzaam en snel werden afgeleid, is kennelijk verloren gegaan. Bij veel uitvoeringen van snelle delen van sonates, concerti en suites uit de barok heb ik meer het gevoel van een soort Olympische Spelen dan van een muzikaal evenement."
+    },
+    "byzantinemusic": {
+      "ref1": "a. 'Die Hypothese eines Mensuralisten?' [De hypothese van een mensuralist?], <em>Die Musikforschung</em> 35 (1982), 148-154.",
+      "ref2": "b. 'Enkele opmerkingen over ritme en metrum van de Byzantijnse gezangen', <em>Mededelingen van het Instituut voor Liturgiewetenschap Rijksuniversiteit Groningen</em> 17 (1983), 36-40.",
+      "pdfLink": "Zie de <a href=\"pdfs/beitrage.pdf\" target=\"_blank\">artikelen</a> in het Duits als pdf (758 Kb).",
+      "summaryTitle": "Samenvatting.",
+      "p1": "Het ritme van de kanons en stichera in midden-Byzantijnse notatie is in principe binair, met een regelmatige opeenvolging van 'opheffingen' en 'neerslagen'. Met uitzondering van enkele onregelmatigheden en van bepaalde verlengingen van de slotlettergreep van een frase, verschijnt dit binaire metrum als we de lettergrepen die diple, duo apostrophoi, twee apostrophoi onder elkaar, kratema, piasma, xeron klasma of een neum bestaande uit een bareia plus oxeia, petaste of apoderma hebben, de totale waarde van twee chronoi geven (lange lettergreep), terwijl de andere neumen de waarde van één chronos krijgen (korte lettergreep). Lange lettergrepen vallen op de neerslag. De slotlettergrepen van de verschillende frasen vallen ook op de neerslag, zelfs wanneer ze kort zijn.",
+      "p2": "Korte lettergrepen met twee tonen die een stijgende secunde vormen (grotere stijgende intervallen in onderverdelingswaarden komen niet voor) worden aangegeven met duo kentemata als de tweede toon. Korte lettergrepen met twee tonen die een dalend interval vormen worden aangegeven door een bareia, waarbij de tweede toon niet wordt genoteerd wanneer het een anticipatie is. Korte lettergrepen met een toegevoegde lagere secunde als vluchtige siernoot worden aangegeven door een tzakisma, waarbij de ornamentele toon niet wordt genoteerd wanneer het een anticipatie is.",
+      "p3": "In het geval van korte lettergrepen geeft een oxeia of petaste de plaats aan waar een melodie begint te dalen. Het verschil kan zijn dat een petaste een glissando-achtige uitvoering aangeeft maar een oxeia niet. (Ook in andere contexten moeten we glijdende melodische bewegingen aannemen, met name bij duo kentemata, bareia en piasma.) In het geval van lange lettergrepen geeft een oxeia of petaste het begin van de tweede chronos aan.",
+      "p4": "De versaccenten komen voor 35% voor op lange lettergrepen, voor 40% op korte lettergrepen die op een neerslag vallen, en voor 25% op korte lettergrepen die op een opheffing vallen. Accenten die niet op de neerslag vallen, komen over het algemeen, ter compensatie, voor op een melodisch hoogtepunt; ze hebben dan een toonhoogteaccent. Een kouphisma wordt gevonden bij een korte lettergreep die het versaccent draagt en op een opheffing valt direct voor de slotlettergreep van een frase. We moeten bedenken dat het metrum van Byzantijnse hymnen niet moet worden vergeleken met de sterk geaccentueerde maten van latere westerse muziek, maar eerder moet worden beschouwd als een ordeningsprincipe analoog aan dat van het mensurale ritme in de renaissance. Met een regelmatig vloeiende tactus kunnen woordaccenten, indien muzikaal goed geplaatst, goed op de opheffing vallen. Het zijn juist deze 'off-beat' accenten en de manier waarop ze muzikaal worden behandeld die Byzantijnse hymnen hun bijzondere karakter, hun charme geven. Dit kan een bewust stijlelement zijn, waardoor ze een rol kunnen vervullen als bemiddelaar tussen de transcendente en de waarneembare wereld."
+    },
+    "officium": {
+      "ref": "'Het ritme van de officiumantifonen in relatie tot dat van de Byzantijnse stichera', <em>Tijdschrift voor Gregoriaans</em> 27 (2002), 54-62, 106-110.",
+      "pdfLink": "Het complete artikel in het Nederlands is <a href=\"pdfs/antifonen.pdf\" target=\"_blank\">hier</a> te vinden als pdf (1.4 MB).",
+      "englishRef": "Een Engelse vertaling door Kevin M. Rooney van het complete artikel is te vinden in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Samenvatting.",
+      "p1": "Bij het bestuderen van officiumantifonen merkte ik op dat in een hele reeks antifonen die gebaseerd zijn op één en dezelfde melodie, in elk geval een constant binair metrum ontstaat als we de maat van de bijbehorende neumen uit Codex Hartker consequent interpreteren. Toen zag ik dat deze antifonen in deze vorm ook voldeden aan de basisregel voor de bepaling van de lengte van de lettergrepen van Byzantijnse stichera. Dit is de regel: een beklemtoonde lettergreep, of een slotlettergreep, die gevolgd wordt door geen of een even aantal onbeklemtoonde lettergrepen, is lang; de andere lettergrepen zijn kort. De relatie die zo ontstaat tussen deze officiumantifonen en Byzantijnse stichera moet worden gezien als een sterk argument ten gunste van een mensurale interpretatie van de neumen in Codex Hartker.",
+      "p2": "We kunnen dan de volgende regels formuleren voor de verschillende neumen, d.w.z. het eenvoudige teken of de combinatie van tekens voor één lettergreep:<br/>- De tonen van een hoekige pes en een clivis met een episema hebben elk de lengte van één chronos (lange lettergreep).<br/>- De tonen van een ronde pes en een clivis zonder episema hebben een totale lengte van één chronos, dus elk onderverdelingswaarde (korte lettergreep).<br/>- Een tractulus met episema en een virga met episema hebben de lengte van twee chronoi (lange lettergreep).<br/>- Een tractulus zonder episema en een virga zonder episema hebben over het algemeen de lengte van één chronos (korte lettergreep).<br/>- Twee opeenvolgende tractuli op dezelfde toonhoogte aan het einde van een frase hebben elk de lengte van twee chronoi (twee lange slotlettergrepen achter elkaar aan het einde van een 'redundante cadens').<br/>- Een virga strata (= virga + oriscus) heeft de lengte van twee chronoi (lange lettergreep), een afzonderlijke oriscus heeft de lengte van een chronos (korte lettergreep). Gezien het voorkomen van vergelijkbare figuren in Griekse kerkmuziek, en het karakteristieke gebruik van de oriscus bij toonherhalingen, ook in het bijzonder wanneer er gevaar bestaat dat de klinker aan het einde van een woord niet zou worden gescheiden van dezelfde klinker aan het begin van het volgende woord, lijkt het waarschijnlijk dat we in het geval van een <u>oriscus</u> te maken hebben met een toon die wordt voorafgegaan door een korte bovenhulptoon (acciaccatuur).",
+      "p3": "Er is nog een tweede melodie waarop verschillende antifonen zijn gebaseerd. Een analyse van deze antifonen leidt tot dezelfde resultaten als hierboven vermeld.",
+      "p4": "Ook andere Hartker-antifonen vertonen, als we de bovenstaande regels voor mensurale interpretatie in acht nemen, een volledig of grotendeels consistent binair metrum. In mijn artikel geef ik hiervan vijf voorbeelden. Een daarvan toont terloops, wanneer de verschillende notaties van één en dezelfde toonfiguur worden vergeleken, dat een <u>quilisma</u> kennelijk een Schleifer-achtig ornament is.",
+      "p5": "Toch zijn er nogal wat antifonen waarin het binaire ritme onderbroken lijkt te worden, ook als we in aanmerking nemen dat er episema's kunnen zijn weggelaten of andere fouten zijn gemaakt, en korte beklemtoonde lettergrepen kunnen op een opheffing vallen (mits ze melodisch juist geplaatst zijn), enz. Dit verschijnsel komt vaker voor in Codex Hartker dan in Byzantijnse stichera. Als voorbeeld hiervan heb ik het bekende <em>In paradisum</em> getranscribeerd, inclusief het relevante psalmvers."
+    },
+    "gregorian": {
+      "ref": "'Het ritme van het gregoriaans', <em>Tijdschrift voor Gregoriaans</em> 30 (2005) 15-22, 49-53, 82-88.",
+      "pdfLink": "Het artikel in het Nederlands is <a href=\"pdfs/gregoriaans.pdf\" target=\"_blank\">hier</a> te vinden als pdf (888 Kb)",
+      "englishRef": "Een Engelse vertaling door Kevin M. Rooney van het complete artikel is te vinden in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Samenvatting.",
+      "p1": "De zogenaamde semiologische interpretatie van het gregoriaans, zoals ontwikkeld door Cardine en zijn volgelingen, was een grote stap vooruit ten opzichte van de eerder gebruikelijke 'Solesmes'-stijl van zingen. Ik denk echter dat we nog enkele stappen verder moeten gaan als we de betekenis en de schoonheid van het oorspronkelijke gregoriaans willen terugvinden, met name wat betreft de verbinding van tonen, de ornamenten en het ritme. Gedurende de zeven jaar dat ik een gregoriaans koor leidde, kon ik mijn ideeën in de praktijk uitwerken en toetsen.",
+      "p2": "Wat de <em>toonproductie</em> betreft, denk ik dat we de bedoeling van de neumenschrijvers dichter benaderen als we niet alleen naar de tonen zelf luisteren maar met name naar de overgangen, de beweging van de ene toon naar de volgende. Zoals we ook in andere vocale monofone repertoires kunnen waarnemen, zullen glissando-achtige overgangen een grote rol spelen. Het is kenmerkend voor Griekse kerkmuziek, waarin we dit verschijnsel vaak kunnen waarnemen, evenals voor Byzantijnse kerkmuziek, om niet de individuele tonen van een melodie aan te geven, maar alleen de intervallen tussen de tonen.",
+      "p3": "Wat de <em>ornamenten</em> betreft, heeft de 'semiologische' interpretatie onze aandacht gevestigd op de 'gleitende Tonansatz' [glijdende aanzet] van de 'quilisma-pes', de 'pes initio debilis' en de 'torculus initio debilis'. Ik heb aangetoond dat het waarschijnlijk is dat behalve deze neumen, die in feite identiek zijn aan respectievelijk virga's en een clivis benaderd door een korte lagere hulptoon, ook andere neumen met zulke hulptonen beginnen. Verder heb ik aangetoond dat de muzikale en tekstuele context waarin een oriscus vaak voorkomt, het waarschijnlijk maakt dat dit teken een toon aanduidt die wordt voorafgegaan door een korte bovenhulptoon. In Griekse kerkmuziek is dit een van de meest voorkomende ornamenten.",
+      "p4": "Wat het <em>ritme</em> betreft, ben ik van mening dat het verlangen onder de semiologen om elke vorm van 'mensuralisme' te vermijden gebaseerd is op een vooroordeel. Er zijn goede argumenten voor de aanname dat er oorspronkelijk inderdaad verschillende categorieën van nootwaarden waren, en niet alleen een breed scala aan 'nuances'. Ik verwijs naar a) relevante uitspraken van middeleeuwse theoretici, b) het fundamentele verschil in vorm van de uncinus en het punctum in de notatie van Laon, en de over het algemeen disjuncte notatie van 'nicht kurrente' [niet-lopende] neumelementen tegenover de conjuncte notatie van 'kurrente' [lopende] neumelementen in hetzelfde manuscript, en c) het feit dat een 'mensuraal' gregoriaans dan aansluit bij genetisch verwante vocale monofone repertoires zoals Byzantijnse, Griekse, Syrische en Koptische kerkmuziek.",
+      "p5": "We kunnen de neumtabellen van Göschl en Agustoni in hun bekende boek over de semiologische interpretatie van het gregoriaans gebruiken als uitgangspunt voor het ritme: de 'nicht-kurrente' noten geven de waarde van één chronos, één tijdseenheid (longae), en de 'kurrente' noten geven de waarde van een halve chronos, een onderverdelingswaarde (breves). Een aantal correcties is echter noodzakelijk. In de eerste plaats moet worden opgemerkt dat niet alleen de korte vorm van de salicus/scandicus, maar ook de korte vorm van de torculus, porrectus en climacus het ritme brevis-brevis-longa hebben. Dit blijkt uit de notatie van Nonantola. In Griekse kerkmuziek is dit ook het normale ritme van drietonige lettergrepen. Als we de incidentele korte 'inleidende lettergrepen' met de waarde van een halve chronos aan het begin van een frase buiten beschouwing laten, dan hebben de een-, twee- en drietonige lettergrepen een ritme dat hun totale duur brengt op een geheel aantal chronoi. Dit geldt ook voor een groot aantal viertonige neumen. Alleen lettergrepen die het ritme brevis-brevis-brevis-longa lijken te hebben, zouden de uitzondering zijn. Nadere analyse leidt echter tot het vermoeden dat de eerste toon dan een korte siernoot is: we kunnen deze neumen bijna altijd interpreteren als een van de drietonige neumen salicus, torculus, porrectus en climacus, voorafgegaan door een korte hulptoon. Voor de porrectus plus korte hulptoon is deze interpretatie in een aantal gevallen aantoonbaar correct. Vijftonige lettergrepen lijken zich vergelijkbaar te gedragen. Afgezien van de eerder genoemde korte inleidende lettergrepen – die we ook in Griekse kerkmuziek tegenkomen – en van de ornamenten, is er dus in gregoriaanse gezangen die zich beperken tot het gebruik van een- tot vijftonige lettergrepen, een voortdurende beweging in longae. We kunnen de longa beschouwen als een tel, precies zoals in Byzantijnse en Griekse kerkmuziek.",
+      "p6": "De ritmische interpretatie van langere melismen is een gecompliceerde aangelegenheid. Maar het is mogelijk regels te formuleren voor samengestelde neumen, en meestal kan een bevredigende oplossing worden gevonden. J.W.A. Vollaerts publiceerde baanbrekend werk op dit gebied in 1960. Mijn artikel geeft een aantal voorbeelden van wat we kunnen verwachten tegen te komen in melismatische gezangen. In het geval van langere melismen met veel onderverdelingen lijkt de beweging in longae vaak onderbroken te worden. Was er ten tijde van de vroegste muzikale notatie van het gregoriaans onzekerheid over het oorspronkelijke ritme?",
+      "p7": "Hoewel we in het gregoriaans vaak min of meer uitgebreide passages tegenkomen die een in principe binair metrum lijken te hebben, is dit regelmatige metrum minder fundamenteel dan in Byzantijnse en Griekse kerkmuziek: zie de 'mensurale streepjes' onder de notenbalken in de muziekvoorbeelden."
+    },
+    "latinhymn": {
+      "ref": "'Het ritme van de Latijnse hymnen', <em>Tijdschrift voor Gregoriaans, 32 (2007), 147-151, 33 (2008), 25-29.</em>",
+      "note": "(Dit artikel is een herziening van de aantekeningen aan het einde van het boek <em>Hymnen</em>, Tournai 1967, dat samen met J.W. Schulte Nordholt werd geschreven.)",
+      "pdfLink": "Het artikel in het Nederlands is <a href=\"pdfs/hymnen.pdf\" target=\"_blank\">hier</a> te vinden als pdf (253KB).",
+      "englishRef": "Een Engelse vertaling door Kevin M. Rooney van het complete artikel is te vinden in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Samenvatting.",
+      "p1": "Wat het ritme van Latijnse hymnen betreft, heb ik het gedetailleerde standpunt van Ewald Jammers nauwgezet gevolgd. Van 17 tot 19 augustus 1965 bezocht ik hem in Heidelberg om meer te weten te komen over zijn opvattingen. Ik was al zeer onder de indruk van het feit dat hij erin was geslaagd de oudste hymnmelodieën van de Milanese en Cisterciënzer traditie, verbonden met metrische teksten van Ambrosius en waarschijnlijk uit zijn tijd daterend, te identificeren door hun kenmerken te vergelijken met die van hymnmelodieën uit een latere tijd, verbonden met niet-metrische, ritmische teksten. (Zie Ewald Jammers, 'Rhythmische und tonale Studien zur Musik der Antike und des Mittelalters' II (Auf dem Wege zum Mittelalter), <em>Archiv für Musikforschung</em> 8 (1943), 27-45.) De oudste melodieën zijn samengesteld uit melodische eenheden die overeenkomen met een metrum, een halfvers; in die melodieën vinden we disjuncte beweging meestal tussen de metra, soms ook tussen de voeten (de jamben), terwijl melismen meestal worden gevonden op de lange lettergrepen van de jambische dimeter. In latere melodieën is het hele vers een melodische eenheid, disjuncte beweging wordt meestal gevonden vóór beklemtoonde lettergrepen, en melismen meestal op lettergrepen vóór een beklemtoonde lettergreep. De metrische versstructuur leidt gemakkelijk, in de vroege melodieën, tot de aanname van een oorspronkelijk ternair ritme, en voor de latere melodieën tot de aanname van een oorspronkelijk binair ritme: de noodzaak van een ternair ritme is niet aanwezig in de ritmische versstructuur. Ik vond een mooi bewijs voor een mensurale in plaats van de later gebruikelijke aequale uitvoering (uitvoering met min of meer gelijke ritmische waarden) van de hymnen van Ambrosius in de melodie van <em>Intende qui regis Israel.</em> Toen het begrip van het metrische karakter van de tekst was verdwenen, zijn de woorden op de melodie, kennelijk nog steeds in ternair ritme gezongen, verschoven zodat de tekstaccenten op de neerslag vallen.",
+      "p2": "Hoewel na ca. 800 een binair ritme normaal zal zijn geweest voor hymnen, is het niet onaannemelijk dat de oude metrische hymnen hun oorspronkelijke ritme behielden en gewoon meer werden versierd. Er is een aanwijzing dat in Milaan de Ambrosiaanse hymnen zelfs aan het begin van de 20ste eeuw nog in een ternair ritme werden gezongen. In de loop van de 12de eeuw moeten we voor de hymnen en sequenties een invloed aannemen van de modale, ternaire ritmes die zich vanuit Notre Dame in Parijs verspreidden. In de 14de eeuw waren de bestaande hymnmelodieën grotendeels aequaal geworden, d.w.z. elke toon had dezelfde lengte, onafhankelijk van zijn structurele of ornamentele karakter. Dit gebeurde kennelijk onder invloed van het gregoriaans, dat al rond het jaar 1000 zijn oorspronkelijke ritme had verloren. Slechts enkele melodieën, zoals het populaire <em>Conditor alme siderum</em>, lijken aan dit proces te zijn ontsnapt.",
+      "p3": "Als we de varianten van één en dezelfde melodie uit de verschillende handschriften naast elkaar leggen, kunnen we waarnemen welke noten moeten worden geïnterpreteerd als ornamenten, ontwikkeld uit de manier van zingen, en welke meer structureel zijn. Doorgangstonen en naburtonen konden worden toegevoegd, evenals anticipaties en vertragingen. De laatste twee typen, waarbij aan het einde van een lettergreep de (eerste) toon van de volgende lettergreep al wordt bereikt, of waarbij het begin van een lettergreep de (laatste) toon van de vorige lettergreep herhaalt, tonen een voorkeur voor 'Verschleifungen', voor een portamento-manier van bewegen van de ene toon naar de volgende. Men moet oppassen geen afzonderlijke tonen te zingen, maar ze te verbinden, ze te interpreteren als een bewegingseenheid."
+    },
+    "gruuthuse": {
+      "ref1": "a. 'The Music Notation of the Gruuthuse Manuscript and Related Notations', <em>Tijdschrift van de Vereniging voor Nederlandse Muziekgeschiedenis</em> XXII (1972), 231-251.",
+      "pdfLink1": "Zie het originele artikel <a href=\"pdfs/gruuthuse.pdf\" target=\"_blank\">hier</a> in pdf (1.1 MB)",
+      "ref2": "b. Samen met Kees Vellekoop: 'Aspects of Stroke Notation in the Gruuthuse Manuscript and other Sources', <em>Tijdschrift van de Vereniging voor Nederlandse Muziekgeschiedenis</em> XXXIV (1984), 3-25.",
+      "pdfLink2": "Zie het originele artikel <a href=\"pdfs/aspects.pdf\" target=\"_blank\">hier</a> in pdf (2.6 MB)"
+    },
+    "genevanpsalm": {
+      "ref1": "a. 'Het calvinistische psalter. Een onderzoek naar ritmische verschijnselen in tekst en melodie, en de consequenties daarvan voor de nieuwe psalmberijming', <em>Kerk en Eredienst</em> XIII (1959), 238-256. Herdruk in <em>Het Orgel</em> 58 (1962), 29-34.",
+      "ref2": "b. 'Het ritme van de Geneefse psalmmelodieën', <em>Het Orgel</em> 79 (1983), 378-383.",
+      "pdfLink": "De artikelen in het Nederlands met een verbindende tekst zijn <a href=\"pdfs/genevan.pdf\" target=\"_blank\">hier</a> te vinden als pdf (415Kb).",
+      "englishRef": "Een Engelse vertaling door Petra Verwijs van de complete artikelen is <a href=\"pdfs/Gen_Psal_Rhythm_Biezen_Verwijs_corrected.pdf\">hier</a> te vinden.",
+      "summaryTitle": "Samenvatting.",
+      "p1": "De basis van de Franse versbouw is het aantal lettergrepen, niet een patroon van accenten. Buiten de verplichting om een woordaccent te plaatsen op de rijmlettergreep, en in langere regels ook op de lettergreep direct vóór de caesuur, is de Franse dichter vrij in de plaatsing van woordaccenten in het vers. Het over het algemeen uiterst variabele patroon dat wordt gevormd door de woordaccenten in een vers, noem ik het <em>tekstritme</em>. Het blijkt echter dat een componist van een Frans lied de variatie van het tekstritme vaak normaliseert tot een regelmatige opeenvolging van beklemtoonde en onbeklemtoonde lettergrepen – met behoud natuurlijk van de verplichte accenten op de rijmlettergrepen en op de lettergrepen vóór de caesuren. Aangezien in het Frans het accent minder vast gebonden is aan een bepaalde lettergreep van een woord dan in een Germaanse taal, wordt de tekst in een Frans lied zonder moeite aangepast aan de melodie. Deze genormaliseerde ritmische patronen, die we kunnen vinden in het melodische schema van een Frans lied, noem ik het <em>versritme</em>.",
+      "p2": "Statistische studie van het ritme van de melodieën van het Geneefse Psalter toont aan dat deze melodieën een afwisselend versritme aannemen, meestal jambisch, soms trocheïsch. De volgorde sterk-zwak wordt over het algemeen aangegeven door twee opeenvolgende semibreves of twee opeenvolgende minimae, waarbij in het tweede geval de eerste minima op de neerslag van de tactus minor valt in tempus imperfectum, wat de basis is van alle melodieën (zie het tweede van de hierboven genoemde artikelen, punt 3a). Variatie wordt bereikt door af en toe een opeenvolging van twee ternaire metra in te voeren (zie punt 3b en 3c), door hier en daar, hetzij in mannelijk – vrij frequent – , hetzij in vrouwelijk rijm – minder frequent – , discant-cadensen toe te passen met hun karakteristieke syncopen (zie punt 3d en 3e), en door het gebruik van een gesyncopeerde gebonden anticipatie van de eerste noot in een aantal trocheïsche regels (zie punt 3f). De slotnoten van de regels zijn altijd, zelfs in het geval van vrouwelijk rijm, het doel van de melodische beweging, en ze vallen op de neerslag. Normaal gesproken zijn dit semibreves gevolgd door een semibrevirust, dus breves, aangezien zo'n rust met de voorafgaande noot één ritmische eenheid vormt: het is gewoon een ademteken. De lange noten in de melodieën, de semibreves, worden in de eerste plaats gebruikt om de einden van de regels te markeren, en, in het geval van caesuren, om de einden van de regelsegmenten te markeren. Ze tonen ook de structuur van een melodie, bijv. ze geven een verdeling in de melodie aan die niet gerelateerd is aan een caesuur, of ze ronden een melodie of melodisch gedeelte formeel af. Ten slotte lijken ze ook te worden gebruikt om belangrijke woorden in een regel uit de eerste strofe van een psalm te markeren.",
+      "p3": "Er zijn echter zo'n tien melodielijnen waarin het ritme in strijd is met het afwisselende <em>versritme</em>. In elk van deze gevallen lijkt de melodische vorm te worden bepaald door het <em>tekstritme</em> van de eerste strofe (zie punt 9 in het eerste van de hierboven genoemde artikelen). Deze regels vereisten extra aandacht in de Nederlandse berijmde vertaling van het Franse Psalter, aangezien in het Nederlands, zoals in andere Germaanse talen, het woordaccent gebonden is aan de stam. Hier was het noodzakelijk, om de melodieën hun expressiviteit te laten behouden, een botsing tussen woord en toon te vermijden, om zich te conformeren aan het tekstritme van de eerste strofe van de Franse psalm, dat in de eerste plaats de vorm van de melodie had bepaald – dus niet gewoon afwisselend rijmen. Het doel van mijn artikel was hierop te wijzen."
+    },
+    "reformation": {
+      "ref": "'Nogmaals de gemeentezang: het tempo van de reformatorisch kerkliederen', <em>Het Orgel</em> 75 (1979), 446-460.",
+      "pdfLink": "Het artikel in het Nederlands is <a href=\"pdfs/reform.pdf\" target=\"_blank\">hier</a> te vinden als pdf (805KB).",
+      "summaryTitle": "Samenvatting."
+    },
+    "frenchbarok": {
+      "ref": "'Het tempo van de Franse barokdansen', <em>Tempo in de achttiende eeuw</em>, red. K. Vellekoop, Utrecht 1984 (Stimu), 7-25, 37-59.",
+      "pdfLink": "Het originele artikel in het Nederlands is <a href=\"pdfs/frenchbarok.pdf\" target=\"_blank\">hier</a> te vinden als pdf (402kB).",
+      "summaryTitle": "Samenvatting."
+    },
+    "18century": {
+      "ref": "'Maatsoorten en tempo in de eerste helft van de 18de eeuw, in het bijzonder in de orgelwerken van Johann Sebastian Bach', <em>Bachs 'Orgel-Büchlein' in nieuw perspectief</em>, red. P. Peeters, Voorburg 1988 (Kerkmuziek & Liturgie 1), 191-239.",
+      "note": "Het eerste deel van dit artikel werd eerder gepubliceerd in <em>Het Orgel</em> 81 nr. 6 (juni 1985), een speciaal nummer gewijd aan het <em>Internationaal Bach-Congres Groningen</em> 19-22 juni 1985. Het diende als introductie tot mijn presentatie op dat congres voor de deelnemers. De presentatie zelf is het tweede deel van dit artikel.",
+      "pdfLink": "Het originele artikel in het Nederlands is <a href=\"pdfs/bach.pdf\">hier</a> te vinden (als pdf, 1.02 MB).",
+      "summaryTitle": "Samenvatting.",
+      "summaryCredits": "Samenvatting: Paul Peeters<br/>Vertaling: Stephen Taylor"
+    },
+    "deesis_icons": {
+      "icon1": {
+        "title": "Christus Pantokrator",
+        "dimensions": "20 × 15 cm",
+        "description": "Naar een icoon van Euphrosynos, 1542, Dionysiou-klooster op de berg Athos"
+      },
+      "icon2": {
+        "title": "De Maagd Maria",
+        "dimensions": "20 × 15 cm",
+        "description": "Naar een icoon van Euphrosynos, 1542, Dionysiou-klooster op de berg Athos"
+      },
+      "icon3": {
+        "title": "Johannes de Doper",
+        "dimensions": "20 × 15 cm",
+        "description": "Naar een icoon van Euphrosynos, 1542, Dionysiou-klooster op de berg Athos"
+      },
+      "icon4": {
+        "title": "De Aartsengel Michaël",
+        "dimensions": "20 × 16 cm",
+        "description": "Naar een icoon uit het begin van de 13de eeuw, Sint-Catharinaklooster op de berg Sinaï"
+      },
+      "icon5": {
+        "title": "De Aartsengel Gabriël",
+        "dimensions": "20 × 16 cm",
+        "description": "Naar een icoon uit het begin van de 13de eeuw, Sint-Catharinaklooster op de berg Sinaï"
+      }
+    },
+    "despotic_icons": {
+      "icon1": {
+        "title": "Christus Pantokrator",
+        "dimensions": "54 × 42 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1535-45, Iviron-klooster op de berg Athos"
+      },
+      "icon2": {
+        "title": "De Maagd Hodegetria",
+        "dimensions": "54 × 42 cm",
+        "description": "Naar een icoon van Andreas Ritzos, tweede helft van de 15de eeuw, Byzantijns Museum van Athene"
+      }
+    },
+    "dodekaorton_icons": {
+      "icon1": {
+        "title": "De Annunciatie",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1535, Grote Lavra-klooster op de berg Athos"
+      },
+      "icon2": {
+        "title": "De Geboorte",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar iconen van Theophanes de Kretenzer, 1535 en 1546, resp. Grote Lavra-klooster en Stavronikita-klooster op de berg Athos"
+      },
+      "icon3": {
+        "title": "De Opdracht in de Tempel",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van de Kretenzische school, tweede helft van de 16de eeuw, Sint-Catharinaklooster op de berg Sinaï"
+      },
+      "icon4": {
+        "title": "De Doop van Christus",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1546, Stavronikita-klooster op de berg Athos, en een icoon uit 1547, Dionysiou-klooster op de berg Athos"
+      },
+      "icon5": {
+        "title": "De Transfiguratie",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1535, Grote Lavra-klooster op de berg Athos"
+      },
+      "icon6": {
+        "title": "De Opwekking van Lazarus",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een muurschildering van Theophanes de Kretenzer, 1527, Sint-Nikolaos Anapatsas-klooster bij Meteora"
+      },
+      "icon7": {
+        "title": "Intocht in Jeruzalem",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1546, Stavronikita-klooster op de berg Athos"
+      },
+      "icon8": {
+        "title": "De Kruisiging",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Emmanuel Lambardos, tweede helft van de 16de eeuw, Byzantijns Museum van Athene"
+      },
+      "icon9": {
+        "title": "De Anastasis",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon en een muurschildering van Theophanes de Kretenzer, resp. 1535, Grote Lavra-klooster en 1546, Stavronikita-klooster op de berg Athos"
+      },
+      "icon10": {
+        "title": "De Hemelvaart",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1535, Grote Lavra-klooster op de berg Athos"
+      },
+      "icon11": {
+        "title": "Pinksteren",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon van Theophanes de Kretenzer, 1535, Grote Lavra-klooster op de berg Athos"
+      },
+      "icon12": {
+        "title": "Koimesis",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een icoon en een muurschildering van Theophanes de Kretenzer, 1546, Stavronikita-klooster op de berg Athos"
+      }
+    },
+    "other_icons": {
+      "icon1": {
+        "title": "De Engel des Heren",
+        "dimensions": "20 × 15 cm",
+        "description": "Naar een muurschildering van Theophanes de Kretenzer, 1546, Stavronikita-klooster op de berg Athos"
+      },
+      "icon2": {
+        "title": "De Gastvrijheid van Abraham (De Heilige Drie-eenheid)",
+        "dimensions": "23.5 × 19.5 cm",
+        "description": "Naar een icoon uit de 15de eeuw, Byzantijns Museum van Athene"
+      },
+      "icon3": {
+        "title": "De Profeet David",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar een detail van een muurschildering van Theophanes de Kretenzer, 1546, Stavronikita-klooster op de berg Athos"
+      },
+      "icon4": {
+        "title": "De Profeet Elia",
+        "dimensions": "19 × 12.5 cm",
+        "description": "Naar een icoon van Michael Damaskonos, tweede helft van de 16de eeuw, Stavronikita-klooster op de berg Athos"
+      },
+      "icon5": {
+        "title": "Johannes de Evangelist",
+        "dimensions": "20 × 16 cm",
+        "description": "Naar een icoon van Angelos, rond het midden van de 15de eeuw, Sint-Catharinaklooster op de berg Sinaï"
+      },
+      "icon6": {
+        "title": "Sint-Joris",
+        "dimensions": "20 × 16 cm",
+        "description": "Naar een icoon ca. 1500, Venetië, Istituto ellenico di Studi bizantini e post-bizantini"
+      },
+      "icon7": {
+        "title": "Sint-Nicolaas",
+        "dimensions": "23.5 × 18 cm",
+        "description": "Naar verschillende voorbeelden van de Kretenzische School, Andreas Ritzos, tweede helft van de 15de eeuw en Theophanes de Kretenzer, eerste helft van de 16de eeuw"
+      },
+      "icon8": {
+        "title": "Sint-Maarten",
+        "dimensions": "19 × 12.5 cm",
+        "description": "Naar een detail van een schilderij van Hans Memling (Diptiek van Maarten van Nieuwenhove), 1487, Brugge, Hospitaalmuseum"
+      }
+    }
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "nav": {
+    "label": "Jan van Biezen",
+    "home": "Home",
+    "biography": "Jan van Biezen",
+    "articles": "Articles",
+    "icons": "Greek Icons",
+    "gloria": "Morgenhymne Gloria",
+    "contact": "Contact"
+  },
+  "breadcrumbs": {
+    "icons": "Greek Icons",
+    "deesis_icons": "Icons of the Deesis",
+    "despotic_icons": "Despotic Icons",
+    "dodekaorton_icons": "Icons of the Dodekaorton",
+    "other_icons": "Other Icons"
+  },
+  "ui": {
+    "backToTop": "Back to top",
+    "footer": "Jan van Biezen 2007–2021",
+    "audioBrowserFallback": "Install a newer version of your browser to listen to this audio."
+  },
+  "header": {
+    "title": "Rhythm, Metre and Tempo in Early Music"
+  },
+  "meta": {
+    "index": "A collection of articles by Jan van Biezen on rhythm, metre and tempo in early music, including Byzantine hymns, Gregorian chant, and Bach's organ works.",
+    "articles": "Index of articles on rhythm, metre and tempo in early music by Jan van Biezen, covering Byzantine hymns to Bach's organ works.",
+    "icons": "Greek Orthodox icons painted by Jan van Biezen after Byzantine models, including Deesis, Despotic, and Dodekaorton icons.",
+    "biography": "Biography and publications of Jan van Biezen (1927-2021), Dutch musicologist specializing in Byzantine and Latin hymns, Genevan psalms, and Dutch organ history.",
+    "gloria": "Het Gloria (Morgenhymne) in its original form from the Codex Alexandrinus, 5th century, with music by Jan van Biezen.",
+    "contact": "Contact information for inquiries about Jan van Biezen's research on early music and rhythm.",
+    "introduction": "Introduction to Jan van Biezen's research on rhythm, metre and tempo in early music, from Byzantine kanons to Bach's organ works.",
+    "byzantinemusic": "The rhythm of Byzantine hymns: analysis of kanons and stichera in middle Byzantine notation, revealing their binary metre structure.",
+    "officium": "The rhythm of Office antiphons in relation to Byzantine stichera, based on mensural interpretation of Codex Hartker neums.",
+    "gregorian": "The rhythm of Gregorian Chant: tone production, ornaments, and mensural interpretation beyond the semiological approach.",
+    "latinhymn": "The rhythm of Latin hymns: from Ambrosian metric hymns to later binary rhythm, with analysis of melodic ornaments and transitions.",
+    "gruuthuse": "The rhythm of songs in the Gruuthuse manuscript: stroke notation analysis revealing regularities in 14th-century Dutch melodies.",
+    "genevanpsalm": "The rhythm of Genevan psalm melodies: statistical analysis of 16th-century Calvinist Psalter rhythmic patterns and verse structure.",
+    "reformation": "The tempo of Reformation hymns: mensural notation development from 1300-1600 and tempo analysis of Lutheran and Genevan melodies.",
+    "frenchbarok": "The tempo of French Baroque dances: analysis of L'Affilard and Pajot data for Courante, Sarabande, Menuet, Gigue and other dances.",
+    "18century": "Tempo in the first half of the 18th century, especially in the organ works of Johann Sebastian Bach: time signatures and tempo giusto.",
+    "deesis_icons": "Icons of the Deesis painted by Jan van Biezen, including Christ Pantokrator, Virgin Mary, and Archangels Michael and Gabriel.",
+    "despotic_icons": "Despotic icons painted by Jan van Biezen, featuring Christ Pantokrator and the Virgin Hodegetria after Byzantine masters.",
+    "dodekaorton_icons": "Icons of the Dodekaorton (Twelve Great Feasts) painted by Jan van Biezen, from the Annunciation to Koimesis, after Theophanes the Cretan.",
+    "other_icons": "Various icons painted by Jan van Biezen including saints, prophets, and the Holy Trinity after Byzantine and Cretan School masters.",
+    "404": "Page not found - Jan van Biezen's research on rhythm, metre and tempo in early music."
+  },
+  "titles": {
+    "index": "A collection of articles by Jan van Biezen",
+    "articles": "Index of Articles",
+    "icons": "Icons by Jan van Biezen",
+    "biography": "Biography and Publications",
+    "gloria": "Morgenhymne/Gloria",
+    "contact": "Contact",
+    "introduction": "Introduction",
+    "byzantinemusic": "1. The rhythm of Byzantine hymns",
+    "officium": "2. The rhythm of Office antiphons",
+    "gregorian": "3. The rhythm of Gregorian Chant",
+    "latinhymn": "4. The rhythm of Latin hymns",
+    "gruuthuse": "5. The rhythm of songs in the Gruuthuse manuscript",
+    "genevanpsalm": "6. The rhythm of Genevan psalms",
+    "reformation": "7. The tempo of hymns of the Reformation, related to the tempi of polyphonic music in mensural notation",
+    "frenchbarok": "8. The tempo of French Baroque dances",
+    "18century": "9. The tempo in the first half of the 18th century, especially in the organ works of Johann Sebastian Bach",
+    "deesis_icons": "Icons of the Deesis",
+    "despotic_icons": "Despotic Icons",
+    "dodekaorton_icons": "Icons of the Dodekaorton",
+    "other_icons": "Other Icons",
+    "404": "Page Not Found"
+  },
+  "content": {
+    "index": {
+      "card1": "The tower of the 'Dorpskerk' at Wassenaar, a church that has been close to me since childhood. My interests and activities in church music and church organs started there.",
+      "card2": "An Easter song from the 7th century on a melody of a hymn by Ambrosius. In the 'Liedboek voor de Kerken' at which creation I was closely involved I tried to restore the old melodies to their original form as much as possible.",
+      "card3": "The opening of the 'Golden Kanon' from John Damascene. This Easter song played an important role in my discovery of the rhythm of Byzantine hymns.",
+      "card4": "The 'Anastasis', the Easter icon of the Eastern Church, painted by me after Greek models. Christ is raising Adam from the Hades, the realm of the dead.",
+      "card5": "The choir organ made by Jan van Covelens in 1511 in the 'Grote Kerk' at Alkmaar. During my investigations into the Dutch organs from the renaissance and barock period I made the discovery that Jan van Covelens should be seen as the proper founder of Dutch organ building.",
+      "card6": "The so-called 'Weckmeisterische Temperatur', one of the most brilliant welltempered tuning methods from the barock era. In my diagrams the numbers indicate the deviation from pure fifths and thirds measured in one twelfth of a Pythagorean comma."
+    },
+    "articles": {
+      "introLabel": "A.",
+      "introTitle": "Introduction",
+      "article1Label": "1.",
+      "article1Title": "The rhythm of Byzantine hymns",
+      "article2Label": "2.",
+      "article2Title": "The rhythm of Office antiphons",
+      "article3Label": "3.",
+      "article3Title": "The rhythm of Gregorian chant",
+      "article4Label": "4.",
+      "article4Title": "The rhythm of Latin hymns",
+      "article5Label": "5.",
+      "article5Title": "The rhythm of songs from the Gruuthuse manuscript",
+      "article6Label": "6.",
+      "article6Title": "The rhythm of Genevan psalms",
+      "article7Label": "7.",
+      "article7Title": "The tempo of hymns of the Reformation",
+      "article8Label": "8.",
+      "article8Title": "The tempo of French Baroque dances",
+      "article9Label": "9.",
+      "article9Title": "Tempo in the first half of the 18th century, especially in the organ works of Johann Sebastian Bach"
+    },
+    "icons": {
+      "despotic": "Despotic icons",
+      "dodekaorton": "Icons of the Dodekaorton",
+      "deesis": "Icons of the Deesis",
+      "other": "Other icons"
+    },
+    "biography": {
+      "intro": "(borrowed from the article 'Biezen, Jan van', written by Joost van Gemert, in the second edition of <em>The New Grove Dictionary of Music and Musicians</em>, volume 3. p. 562).",
+      "bio1": "Jan van Biezen (<em>b</em> Wassenaar, 22 April 1927 - <em>d</em> Wassenaar, 24 July 2021). Dutch musicologist. He studied mathematics at the University of Leiden (MSc 1954) and organ with Adriaan Engels; He was a secondary school teacher (1954-72) and organist and choirmaster of the Dutch Reformed Church in Wassenaar (1954-97). He took the doctorate at Utrecht University in 1968, with a dissertation on middle Byzantine Kanon notation. He taught musicology at the Universities of Leiden (1970-89) and Utrecht (1971-88) and was deputy chairman of the Vereniging voor Nederlandse Muziekgeschiedenis (1975-9).",
+      "bio2": "Van Biezen's research is chiefly concerned with aspects of tempo and rhythm (especially in Byzantine and Latin hymns, Genevan psalms, hymns of the Reformation, and 15th-century 'stroke notation'), tuning and temperament, and Dutch organ history. He played a key role in the creation of the <em>Liedboek voor de Kerken</em>, the collection of psalms and hymns that has been used in most of the Dutch Reformed churches from its publication in 1973. He has been involved with the restoration of several important organs in the Netherlands, and has written a standard work on the Dutch organ from the 15th century to the 18th (1995). He has also prepared scholarly editions of Dutch mucic from the 15th, 16th and 17th centuries.",
+      "writingsTitle": "Writings",
+      "editionsTitle": "Editions"
+    },
+    "contact": {
+      "intro": "For questions or comments about the articles and research of Jan van Biezen, please get in touch:"
+    },
+    "404": {
+      "message": "The page you are looking for does not exist or has been moved.",
+      "suggestion": "You can return to the <a href=\"index.html\">homepage</a> or browse the <a href=\"articles.html\">articles</a>."
+    },
+    "gloria": {
+      "credits": {
+        "text": "text: Codex Alexandrinus, 5th century",
+        "music": "music: Jan van Biezen, 2019",
+        "voice": "voice: Margo van Biezen",
+        "organ": "organ: Gerrie Meijers"
+      }
+    },
+    "introduction": {
+      "p1": "The articles I have written during the past fifty years treat almost without exception aspects of rhythm, metre and tempo in diverse types of music from early ecclesiastical chants up to and including the organ works of Johann Sebastian Bach. It is in this field that I have made the greatest number of discoveries and have been able to make a contribution to the progress of musical knowledge.",
+      "p2": "My most important discovery was that the Byzantine kanons and stichera had in principle a binary metre. That fact had hitherto been obscured by an incorrect interpretation of the rhythm of the various neums by leading byzantinologists. I discovered this when I studied the notation of the famous Resurrection Kanon of Johannes Damascene from ca. 1150, found in codex 470 of the Iviron monastery on Mt. Athos. The results of this discovery were formulated in a coherent theory in my dissertation of 1968.",
+      "p3": "A related discovery was that a consistent rhythmic interpretation of the neums in the so-called codex Hartker of ca. 1000 shows that certain groups of office antiphons answer to the same metrical rules as the Byzantine stichera, a related genre: the very same rule appeared to be valid for the choice of the long or short value of the accent-bearing syllables. This is in my view a convincing proof of the fact that the office antiphons also were originally 'mensural', i.e. they had long and short note values in diverse categories.",
+      "p4": "It then seems reasonable that this is also true of the more melismatic antiphons and responsories of the mass. It was indeed possible to formulate a consistent theory for the rhythm of these chants based on the notations of St. Gall and Laon from the 9<sup>th</sup> till the beginning of the 11<sup>th</sup> century, with as essential supplement the notation of Nonantola on the four extant folios from the 10<sup>th</sup> century.",
+      "p5": "A third discovery was that there is a certain regularity in the stroke notation in the Gruuthuse manuscript from the last quarter of the 14<sup>th</sup> century. That meant that the customary metrically arbitrary transcriptions of the melodies could not be correct. The discovered regularity is essential for approaching the original form of the melodies.",
+      "p6": "My earliest article in the field of rhythm and metre concerned the 16<sup>th</sup>-century Genevan psalm melodies. For the planned Dutch rhymed translation of the psalms that had to be sung to these melodies it seemed useful to study their superficially rather irregular rhythm. I discovered that there are certain norms, provided that one excepts some ten melodic lines in this large corpus of hymns. I was able to clarify the cause of the rhythmic deviation of these exceptions, and pointed out to the poets of the new rhymed translation that they would be well advised to take note of this, to avoid doing violence to word-tone relationships.",
+      "p7": "My method of work is probably strongly influenced by my mathematical background. I attempt to achieve the maximum with minimal resources and to find the simplest possible proof for something. My theories are usually based on certain significant facts, on certain regularities that cannot be coïncidental. I value highly the objectivity of the facts. A good theory is characterized by simplicity and coherence, uniformity and consistency. In musical matters it is important to look first at the large picture, and only later to attend to the details. Of course practice plays an important rôle: a relevant theory is only acceptable if it leads to convincing musical structures.",
+      "p8": "The rediscovery of the original rhythm and metre of Byzantine music and Gregorian Chant was for me not only a matter of pure scholarship: I am convinced that the expressiveness, the sense and the beauty of these hymns is optimally revealed only when we return to the original form of the melodies. I would like nothing more than to see this achieved in practice. For this reason I noted in my dissertation the wish that this study would lead to a return of the Byzantine melodies there where they belong, in the Greek church, in their complete and unalloyed beauty. And for Gregorian Chant my singers and I were able, during the seven years that I led a schola, to experience in practice how a more 'authentic' manner of singing improves the connection between text and melody.",
+      "p9": "My study of the tempo of the hymns of the Reformation must also be seen in this light. It was my goal as musical editor of the <em>Liedboek voor de Kerken</em> to return to the old melodies as much as possible of their original luster, and to find a notation that made it possible to see their various tempos. I wrote in a festschrift for the hymn poet and hymn translator Jan Wit: 'Let us sing a Genevan psalm melody as in Calvin's day, a Lutheran hymn as in 16<sup>th</sup>-century Wittenberg, a melody of Crüger as a 17<sup>th</sup>-century figured-bass song and an English hymn or a melody of Bastiaans as would have been customary in the last [i.e. the 19<sup>th</sup>] century'.",
+      "p10": "The increased value that a return to historically informed performance practice provides is however not limited to congregational hymns, but can be observed in all music. For this reason I also cooperated enthusiastically with the 'early music' movement. My study of the tempo of baroque music is a result of this enthusiasm. Unfortunately this subject is still topical. The notion of a norm which was accepted at that time, a 'tempo ordinario' from which slow and fast were derived, has apparently been lost. With many performances of fast movements of sonatas, concerti and suites from the baroque I have more the feeling of a sort of Olympic Games than a musical event."
+    },
+    "byzantinemusic": {
+      "ref1": "a. 'Die Hypothese eines Mensuralisten?' [The hypothesis of a mensuralist?], <em>Die Musikforschung</em> 35 (1982), 148-154.",
+      "ref2": "b. 'Enkele opmerkingen over ritme en metrum van de Byzantijnse gezangen' [Some remarks about the rhythm and meter of Byzantine hymns], <em>Mededelingen van het Instituut voor Liturgiewetenschap Rijksuniversiteit Groningen</em> 17 (1983), 36-40.",
+      "pdfLink": "See the <a href=\"pdfs/beitrage.pdf\" target=\"_blank\">articles</a> in German as pdf (758 Kb).",
+      "summaryTitle": "Summary.",
+      "p1": "The rhythm of the kanons and stichera in middle Byzantine notation are basically binary, with a regular succession of 'upbeats' and 'downbeats'. With the exception of a few irregularities and of certain extensions of the final syllable of a phrase, this binary meter appears if we give the syllables that have diple, duo apostrophoi, two apostrophoi under each other, kratema, piasma, xeron klasma or a neum consisting of a bareia plus oxeia, petaste or apoderma the total value of two chronoi (long syllable), the other neums being given the value of one chronos (short syllable). Long syllables fall on the downbeat. The final syllables of the various phrases also fall on the downbeat, even when they are short.",
+      "p2": "Short syllables with two tones forming an ascending second (greater ascending intervals in subdivision values do not occur) are indicated with duo kentemata as the second tone. Short syllables with two tones forming a descending interval are indicated by a bareia, the second tone being not notated when it is an anticipation. Short syllables with an appended lower second as a cursory grace note are indicated by a tzakisma, the ornamental tone being not notated when it is an anticipation.",
+      "p3": "In the case of short syllables, an oxeia or petaste indicates the place at which a melody begins to descend. The difference may be that a petaste indicates a glissando-like performance but an oxeia doesn't. (Also in other contexts we must assume gliding melodic movements, in particular with duo kentemata, bareia, and piasma.) In the case of long syllables, an oxeia or petaste indicates the beginning of the second chronos.",
+      "p4": "The verse accents occur for 35% on long syllables, for 40% on short syllables falling on a downbeat, and for 25% on short syllables falling on a upbeat. Accents that do not fall on the downbeat generally occur, as compensation, at a melodic high point; they then have pitch accent. A kouphisma is found at a short syllable bearing the verse accent and falling on a upbeat immediately before the final syllable of a phrase. We must remember that the meter of Byzantine hymns is not to be compared with the strongly accented measures of later Western music, but should rather be considered as an ordering principle analogous to that of the mensural rhythm in the Renaissance. With a regular flowing tactus, word accents if musically well placed can well fall on the upbeat. It is precisely these 'off-beat' accents and the manner in which they are handled musically that provide Byzantine hymns with their special character, their charm. This may be a conscious stylistic element, allowing them to fulfill a rôle as mediator between the transcendent and the perceptible world."
+    },
+    "officium": {
+      "ref": "'Het ritme van de officiumantifonen in relatie tot dat van de Byzantijnse stichera' [The rhythm of office antiphons in relation to that of Byzantine stichera], <em>Tijdschrift voor Gregoriaans</em> 27 (2002), 54-62, 106-110.",
+      "pdfLink": "The complete article in Dutch can be found <a href=\"pdfs/antifonen.pdf\" target=\"_blank\">here</a> as pdf (1.4 MB).",
+      "englishRef": "An English Translation by Kevin M. Rooney of the complete article can be found in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Summary.",
+      "p1": "While studying office antiphons I noticed that in a whole series of antiphons that are based on one and the same melody, in each case a constant binary meter arises if we interpret the measure of the associated neums from Codex Hartker consistently. Then I saw that these antiphons in this form also obeyed the basic rule for the determination of the length of the syllables of Byzantine stichera. This is the rule: an accented syllable, or a final syllable, which is followed by none or by an even number of unaccented syllables, is long; the other syllables are short. The relationship that arises thus between these office antiphons and Byzantine stichera must be seen as a strong argument in favor of a mensural interpretation of the neums in Codex Hartker.",
+      "p2": "We can then formulate the following rules for the various neums, i.e. the simple sign or combination of signs for one syllable:<br/>- The tones of an angular pes and a clivis with an episema each have the length of one chronos (long syllable).<br/>- The tones of a round pes and a clivis without episema have a total length of one chronos, ergo each subdivision value (short syllable).<br/>- A tractulus with episema and a virga with episema have the length of two chronoi (long syllable).<br/>- A tractulus without episema and a virga without episema generally have the length of one chronos (short syllable).<br/>- Two consecutive tractulus on the same pitch at the end of a phrase have each the length of two chronoi (two long final syllables in a row at the end of a 'redundant cadence').<br/>- A virga strata (= virga + oriscus) has the length of two chronoi (long syllable), a separate oriscus has the length of a chronos (short syllable). In view of the appearance of similar figures in Greek church music, and the characteristic use of the oriscus with tone repetitions, also in particular when there is a danger that the vowel at the end of a word might not be separated from the same vowel at the beginning of the following word, it seems likely that in the case of an <u>oriscus</u> we have to do with a tone that is preceded by a short upper auxiliary (acciaccatura).",
+      "p3": "There is yet a second melody upon which several antiphons are based. An analysis of these antiphons leads to the same results as those mentioned above.",
+      "p4": "Other Hartker antiphons as well show, if we heed the above rules for mensural interpretation, a completely or largely consistent binary meter. In my article I give five examples of this. One of these shows en passant, when the various notations of one and the same tone figure are compared, that a <u>quilisma</u> is apparently a Schleifer-like ornament.",
+      "p5": "Still there is rather a number of antiphons in which the binary rhythm appears to be interrupted, also if we consider that there may have been episemas left out or other mistakes made, and short accented syllables can fall on an upbeat (provided that they are melodically properly placed), etc. This phenomenon appears more often in Codex Hartker than in Byzantine stichera. As an example of this I have transcribed the well-known <em>In paradisum</em>, including the relevant psalm verse."
+    },
+    "gregorian": {
+      "ref": "'Het ritme van het gregoriaans' [The rhythm of Gregorian Chant], <em>Tijdschrift voor Gregoriaans</em> 30 (2005) 15-22, 49-53, 82-88.",
+      "pdfLink": "The article in Dutch you can find <a href=\"pdfs/gregoriaans.pdf\" target=\"_blank\">here</a> as pdf (888 Kb)",
+      "englishRef": "An English Translation by Kevin M. Rooney of the complete article can be found in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Summary.",
+      "p1": "The so-called semiological interpretation of Gregorian Chant, as developed by Cardine and his followers, was a great step forward from the previously customary 'Solesmes' style of singing. I think however that we must go some steps further if we desire to recover the meaning and the beauty of the original Gregorian Chant, in particular as regards the connection of tones, the ornaments, and the rhythm. During the seven years that I led a Gregorian choir I was able to work out and to test my ideas in practice.",
+      "p2": "Regarding the <em>tone production</em>, I think that we approach the intention of the neum writers more closely if we listen not only to the tones themselves but in particular to the transitions, the movement from one tone to the next. As we can observe in other vocal monophonic repertoires as well, glissando-like transitions will play a major rôle. It is characteristic of Greek church music, in which we can frequently observe this phenomenon, as well as of Byzantine church music, not to indicate the individual tones of a melody, but only the intervals between the tones.",
+      "p3": "Regarding the <em>ornaments</em>, the 'semiological' interpretation has drawn our attention to the 'gleitende Tonansatz' [gliding attack] of the 'quilisma-pes', the 'pes initio debilis' and the 'torculus initio debilis'. I have shown that it is likely that besides these neums, which are in fact identical with respectively virga's and a clivis approached by a short lower auxiliary tone, other neums as well begin with such auxiliaries. Further I have shown that the musical and textual context in which an oriscus often appears makes it likely that this sign indicates a tone that is preceded by a short upper auxiliary. In Greek church music this is one of the most frequent ornaments.",
+      "p4": "Regarding the <em>rhythm</em>, it is my opinion that the desire among the semiologists to avoid any and every form of 'mensuralism' is based on a prejudice. There are good arguments for the assumption that there in fact were originally various categories of note values, and not only a broad range of 'nuances'. I refer to a) relevant statements by medieval theoreticians, b) the fundamental difference in form of the uncinus and the punctum in the notation of Laon, and the generally disjunct notation of 'nicht kurrente' [non-running] neum elements as opposed to the conjunct notation of 'kurrente' [running] neum elements in the same manuscript, and c) the fact that a 'mensural' Gregorian Chant then falls into line with genetically related vocal monophonic repertoires like Byzantine, Greek, Syrian and Coptic church music.",
+      "p5": "We can use the neum tables of Göschl and Agustoni in their well-known book on the semiological interpretation of Gregorian Chant as the point of departure for the rhythm: the 'nicht-kurrente' notes give the value of one chronos, one unit of time (longae), and the 'kurrente' notes give the value of half a chronos, a subdivision value (breves). A number of corrections is however necessary. In the first place it must be observed that not only the short form of the salicus/scandicus, but also the short form of the torculus, porrectus and climacus have the rhythm brevis-brevis-longa. This is manifest from the notation of Nonantola. In Greek church music this is also the normal rhythm of three-tone syllables. If we leave out of consideration the occasional short 'introductory syllables' with the value of half a chronos at the beginning of a phrase, then the one-, two- and three-tone syllables have a rhythm that brings their total duration to an integral number of chronoi. This is applicable to a large number of four-tone neums as well. Only syllables that seem to have the rhythm brevis-brevis-brevis-longa would be the exception. Closer analysis however leads to the suspicion that the first tone is then a short grace note: we can almost always interpret these neums as one of the three-tone neums salicus, torculus, porrectus and climacus, preceded by a short auxiliary. For the porrectus plus short auxiliary this interpretation is in a number of cases demonstrably correct. Five-tone syllables appear to behave similarly. Apart from the short introductory syllables mentioned earlier – which we also encounter in Greek church music – and from the ornaments, there is thus in Gregorian chants that limit themselves to the use of one- to five-tone syllables, a continual movement in longae. We can consider the longa a beat, exactly as in Byzantine and Greek church music.",
+      "p6": "The rhythmical interpretation of longer melismas is a complicated affair. But it is possible to formulate rules for compound neums, and a satisfactory solution can usually be found. J.W.A. Vollaerts published trailblazing work on this matter in 1960. My article gives a number of examples of what we may expect to encounter in melismatic chants. In the case of longer melismas with many subdivisions the movement in longae frequently seems to be interrupted. Was there at the time of the earliest musical notation of Gregorian chant uncertainty as to the original rhythm?",
+      "p7": "Although we often encounter more or less extended passages in Gregorian chant that seem to have a basically binary meter, this regular meter is less fundamental than in Byzantine and Greek church music: see the 'mensural dashes' under the staves in the musical examples."
+    },
+    "latinhymn": {
+      "ref": "'Het ritme van de Latijnse hymnen' [The rhythm of Latin hymns], <em>Tijdschrift voor Gregoriaans, 32 (2007), 147-151, 33 (2008), 25-29.</em>",
+      "note": "(This article is a revision of the notes at the end of the book <em>Hymnen</em>, Tournai 1967, which was written with J.W. Schulte Nordholt.)",
+      "pdfLink": "The article in Dutch you can find <a href=\"pdfs/hymnen.pdf\" target=\"_blank\">here</a> as pdf (253KB).",
+      "englishRef": "An English Translation by Kevin M. Rooney of the complete article can be found in <em>Rhythm, Meter and Tempo in Gregorian Chant</em> (2016), Lancelot Andrewes Press.",
+      "summaryTitle": "Summary.",
+      "p1": "Regarding the rhythm of Latin hymns I have closely followed the detailed viewpoint of Ewald Jammers. From 17 to 19 August, 1965, I visited him in Heidelberg to learn more about his views. I had already been very impressed by the fact that he had managed to identify the oldest hymn melodies of the Milanese and Cistercian tradition, connected with metric texts of Ambrose and probably dating from his time, by comparing their characteristics with those of hymn melodies from a later time, connected with non-metrical, rhythmic texts. (See Ewald Jammers, 'Rhythmische und tonale Studien zur Musik der Antike und des Mittelalters' II (Auf dem Wege zum Mittelalter), <em>Archiv für Musikforschung</em> 8 (1943), 27-45.) The oldest melodies are composed from melodic units corresponding to a metrum, a half verse; in those melodies we find disjunct motion mostly between the metra, sometimes also between the feet (the iambs), while melismas are found mostly on the long syllables of the iambic dimeter. In later melodies the whole verse is a melodic unit, disjunct motion is found mostly before accented syllables, and melismas mostly on syllables before an accented syllable. The metrical verse structure leads easily, in the early melodies, to the assumption of an original ternary rhythm, and for the later melodies to the assumption of an original binary rhythm: the necessity of a ternary rhythm is not present in the rhythmic verse structure. I found a nice proof for a mensural rather than the later customary equalistic performance (performance with more or less equal rhythmic values) of the hymns of Ambrose in the melody of <em>Intende qui regis Israel.</em> When the understanding of the metric character of the text had disappeared, the words to the melody, apparently still sung in ternary rhythm, have been shifted so that the text accents fall on the downbeat.",
+      "p2": "Although after ca. 800 a binary rhythm will have been normal for hymns, it is not implausible that the old metric hymns kept their original rhythm, and were simply more ornamented. There is an indication that in Milan the Ambrosian hymns were still sung in a ternary rhythm even in the beginning of the 20<sup>th</sup> century. In the course of the 12<sup>th</sup> century we must assume for the hymns and sequences an influence of the modal, ternary rhythms that spread from Notre Dame in Paris. In the 14<sup>th</sup> century the existing hymn melodies had become largely equalistic, i.e. each tone had the same length, independent of its structural or ornamental character. This apparently happened under influence of Gregorian chant, that already around the year 1000 had lost its original rhythm. Only a few melodies, such the popular <em>Conditor alme siderum</em>, seem to have escaped this process.",
+      "p3": "If we place the variants of one and the same melody from the various manuscripts next to each other, we can observe which notes must be interpreted as ornaments, developed from the manner of singing, and which are more structural. Passing tones and neighboring tones could be added, as well as anticipations and suspensions. The last two types, in which at the end of a syllable the (first) tone of the next syllable is already reached, or in which the beginning of a syllable repeats the (last) tone of the previous syllable, demonstrate a preference for 'Verschleifungen', for a portamento manner of moving from one tone to the next. One must be careful not to sing separate tones, but to join them, to interpret them as a unit of movement."
+    },
+    "gruuthuse": {
+      "ref1": "a. 'The Music Notation of the Gruuthuse Manuscript and Related Notations', <em>Tijdschrift van de Vereniging voor Nederlandse Muziekgeschiedenis</em> XXII (1972), 231-251.",
+      "pdfLink1": "See the original article <a href=\"pdfs/gruuthuse.pdf\" target=\"_blank\">here</a> in pdf (1.1 MB)",
+      "ref2": "b. Together with Kees Vellekoop: 'Aspects of Stroke Notation in the Gruuthuse Manuscript and other Sources', <em>Tijdschrift van de Vereniging voor Nederlandse Muziekgeschiedenis</em> XXXIV (1984), 3-25.",
+      "pdfLink2": "See the original article <a href=\"pdfs/aspects.pdf\" target=\"_blank\">here</a> in pdf (2.6 MB)"
+    },
+    "genevanpsalm": {
+      "ref1": "a. 'Het calvinistische psalter. Een onderzoek naar ritmische verschijnselen in tekst en melodie, en de consequenties daarvan voor de nieuwe psalmberijming' [The Calvinist Psalter. An investigation of rhythmic traits in text and melody, and their consequences for the new rhymed translation], <em>Kerk en Eredienst</em> XIII (1959), 238-256. Reprint in <em>Het Orgel</em> 58 (1962), 29-34.",
+      "ref2": "b. 'Het ritme van de Geneefse psalmmelodieën' [The rhythm of the Genevan psalm melodies], <em>Het Orgel</em> 79 (1983), 378-383.",
+      "pdfLink": "The articles in Dutch with a combining text you can find <a href=\"pdfs/genevan.pdf\" target=\"_blank\">here</a> in pdf (415Kb).",
+      "englishRef": "An English Translation by Petra Verwijs of the complete articles can be found in <a href=\"pdfs/Gen_Psal_Rhythm_Biezen_Verwijs_corrected.pdf\">here</a>.",
+      "summaryTitle": "Summary.",
+      "p1": "The basis of French versification is the number of syllables, not a pattern of accents. Outside of the obligation to place a word accent on the rhyme syllable, and in longer lines also on the syllable immediately before the caesura, the French poet is free in the placement of word accents in the verse. The generally extremely variable pattern formed by the word accents in a verse, I call the <em>text rhythm</em>. It appears however that a composer of a French song often normalizes the variety of the text rhythm to a regular succession of accented and unaccented syllables – maintaining of course the obligatory accents on the rhyme syllables and on the syllables before the caesuras. Since in French the accent is less firmly bound to a certain syllable of a word than in a Germanic language, the text in a French song is adapted with no difficulty to the melody. These normalized rhythmic patterns, that we can find in the melodic scheme of a French song, I call the <em>verse rhythm</em>.",
+      "p2": "Statistical study of the rhythm of the melodies of the Genevan Psalter shows that these melodies assume an alternating verse rhythm, usually iambic, sometimes trochaic. The sequence strong-weak is generally indicated by two consecutive semibreves or two consecutive minimae, with in the second case the first minima on the downbeat of the tactus minor in tempus imperfectum, which is the basis of all the melodies (see the second of the articles referenced above, point 3a). Variety is achieved by introducing now and then a succession of two ternary metra (see point 3b and 3c), by application here and there, either in masculine – rather frequent – , or in feminine rhyme – less frequent – , of discant cadences with their characteristic syncopes (see point 3d and 3e), and by the use of a syncopated tied anticipation of the first note in a number of trochaic lines (see point 3f). The final tones of the lines are always, even in the case of feminine rhymes, the goal of the melodic movement, and they fall on the downbeat. Normally these are semibreves followed by a semibreve rest, breves in other words, since such a rest form with the preceding note one rhythmic entity: it is simply a breathing mark. The long notes in the melodies, the semibreves, are used in the first place to mark the ends of the lines, and, in the event of caesuras, to mark the ends of the line segments. They also show the structure of a melody, e.g. they indicate a division in the melody that is not related to a caesura, or they round off a melody or melodic section formally. Finally, they appear also to be used to mark important words in a line from the first strophe of a psalm.",
+      "p3": "There are however some ten melody lines in which the rhythm contradicts the alternating <em>verse rhythm</em>. In each of these cases the melodic form seems to be determined by the <em>text rhythm</em> of the first strophe (see point 9 in the first of the above referenced articles). These lines demanded extra attention in the Dutch rhymed translation of the French Psalter, since in Dutch, as in other Germanic languages, the word accent is tied to the root. Here it was necessary, in order to allow the melodies to maintain their expressiveness, to avoid a collision between word and tone, to conform to the text rhythm of the first strophe of the French psalm, which had determined the form of the melody in the first place – ergo not simply to rhyme alternatingly. The goal of my article was to point this out."
+    },
+    "reformation": {
+      "ref": "'Nogmaals de gemeentezang: het tempo van de reformatorisch kerkliederen' [Congregational singing revisited: the tempo of hymns of the Reformation], <em>Het Orgel</em> 75 (1979), 446-460.",
+      "pdfLink": "The article in Dutch you can find <a href=\"pdfs/reform.pdf\" target=\"_blank\">here</a> as pdf (805KB).",
+      "summaryTitle": "Summary."
+    },
+    "frenchbarok": {
+      "ref": "'Het tempo van de Franse barokdansen' [The tempo of French Baroque dances], <em>Tempo in de achttiende eeuw</em>, red. K. Vellekoop, Utrecht 1984 (Stimu), 7-25, 37-59.",
+      "pdfLink": "The original article in Dutch you can find <a href=\"pdfs/frenchbarok.pdf\" target=\"_blank\">here</a> in pdf. (402kB)",
+      "summaryTitle": "Summary."
+    },
+    "18century": {
+      "ref": "'Maatsoorten en tempo in de eerste helft van de 18de eeuw, in het bijzonder in de orgelwerken van Johann Sebastian Bach' [Time signatures and tempo in the first half of the 18<sup>th</sup> century, in particular in the organ works of Johann Sebastian Bach], <em>Bachs 'Orgel-Büchlein' in nieuw perspectief</em>, red. P. Peeters, Voorburg 1988 (Kerkmuziek & Liturgie 1), 191-239.",
+      "note": "The first part of this article was previously published in <em>Het Orgel </em>81 nr. 6 (juni 1985), a special issue dedicated to the <em>Internationaal Bach-Congres Groningen</em> 19-22 juni 1985. It served as an introduction to my presentation at that congress for its parcipitants. The presentation itself is the second part of this article.",
+      "pdfLink": "The original article in dutch you can find <a href=\"pdfs/bach.pdf\">here</a> (as pdf, 1.02 MB).",
+      "summaryTitle": "Summary.",
+      "summaryCredits": "Summary: Paul Peeters<br/>Translation: Stephen Taylor"
+    },
+    "deesis_icons": {
+      "icon1": {
+        "title": "Christ Pantokrator",
+        "dimensions": "20 × 15 cm",
+        "description": "After an icon by Euphrosynos, 1542, Dionysiou Monastery on Mount Athos"
+      },
+      "icon2": {
+        "title": "The Virgin Mary",
+        "dimensions": "20 × 15 cm",
+        "description": "After an icon by Euphrosynos, 1542, Dionysiou Monastery on Mount Athos"
+      },
+      "icon3": {
+        "title": "St. John the Baptist",
+        "dimensions": "20 × 15 cm",
+        "description": "After an icon by Euphrosynos, 1542, Dionysiou Monastery on Mount Athos"
+      },
+      "icon4": {
+        "title": "The Archangel Michael",
+        "dimensions": "20 × 16 cm",
+        "description": "After an icon painted in the early 13th century, St Catharine Monastery on Mount Sinai"
+      },
+      "icon5": {
+        "title": "The Archangel Gabriel",
+        "dimensions": "20 × 16 cm",
+        "description": "After an icon painted in the early 13th century, St Catharine Monastery on Mount Sinai"
+      }
+    },
+    "despotic_icons": {
+      "icon1": {
+        "title": "Christ Pantokrator",
+        "dimensions": "54 × 42 cm",
+        "description": "After an icon by Theophanes the Cretan, 1535-45, Iviron Monastery on Mount Athos"
+      },
+      "icon2": {
+        "title": "The Virgin Hodegetria",
+        "dimensions": "54 × 42 cm",
+        "description": "After an icon by Andreas Ritzos, second half of the 15th century, Byzantine Museum of Athens"
+      }
+    },
+    "dodekaorton_icons": {
+      "icon1": {
+        "title": "The Annunciation",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1535, Great Lavra Monastery on Mount Athos"
+      },
+      "icon2": {
+        "title": "The Nativity",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After icons by Theophanes the Cretan, 1535 and 1546, resp. Great Lavra Monastery and Stavronikita Monastery on Mount Athos"
+      },
+      "icon3": {
+        "title": "The Presentation in the Temple",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon of the Cretan school, second half of the 16th century, St. Catharine Monastery on Mount Sinai"
+      },
+      "icon4": {
+        "title": "The Baptism of Christ",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1546, Stavronikita Monastery on Mount Athos, and an icon painted in 1547, Dionysiou Monastery on Mount Athos"
+      },
+      "icon5": {
+        "title": "The Transfiguration",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1535, Great Lavra Monastery on Mount Athos"
+      },
+      "icon6": {
+        "title": "The Raising of Lazarus",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After a wallpainting by Theophanes the Cretan, 1527, St Nikolaos Anapatsas Monastery on Meteora"
+      },
+      "icon7": {
+        "title": "Entry into Jerusalem",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1546, Stavronikita Monastery on Mount Athos"
+      },
+      "icon8": {
+        "title": "The Crucifixion",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Emmanuel Lambardos, second half of the 16th century, Byzantine Museum of Athens"
+      },
+      "icon9": {
+        "title": "The Anastasis",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon and a wallpainting by Theophanes the Cretan, resp. 1535, Great Lavra Monastery and 1546, Stavronikita Monastery on Mount Athos"
+      },
+      "icon10": {
+        "title": "The Ascension",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1535, Great Lavra Monastery on Mount Athos"
+      },
+      "icon11": {
+        "title": "Pentecost",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon by Theophanes the Cretan, 1535, Great Lavra Monastery on Mount Athos"
+      },
+      "icon12": {
+        "title": "Koimesis",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After an icon and a wallpainting by Theophanes the Cretan, 1546, Stavronikita Monastery on Mount Athos"
+      }
+    },
+    "other_icons": {
+      "icon1": {
+        "title": "The Angel of the Lord",
+        "dimensions": "20 × 15 cm",
+        "description": "After a wallpainting by Theophanes the Cretan, 1546, Stavronikita Monastery on Mount Athos"
+      },
+      "icon2": {
+        "title": "The Hospitality of Abraham (The Holy Trinity)",
+        "dimensions": "23.5 × 19.5 cm",
+        "description": "After an icon painted in the 15th century, Byzantine Museum of Athens"
+      },
+      "icon3": {
+        "title": "The Prophet David",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After a detail of a wallpainting by Theophanes the Cretan, 1546, Stavronikita Monastery on Mount Athos"
+      },
+      "icon4": {
+        "title": "The Prophet Elijah",
+        "dimensions": "19 × 12.5 cm",
+        "description": "After an icon by Michael Damaskonos, second half of the 16th century, Stavronikita Monastery on Mount Athos"
+      },
+      "icon5": {
+        "title": "St. John the Evangelist",
+        "dimensions": "20 × 16 cm",
+        "description": "After an icon by Angelos, around the middle of the 15th century, St Catherine Monastery on Mount Sinai"
+      },
+      "icon6": {
+        "title": "St. George",
+        "dimensions": "20 × 16 cm",
+        "description": "After an icon painted ca. 1500, Venedig, Istituto ellenico di Studi bizantini e post-bizantini"
+      },
+      "icon7": {
+        "title": "St. Nicholas",
+        "dimensions": "23.5 × 18 cm",
+        "description": "After several examples of the Cretan School, Andreas Ritzos, second half of the 15th century and Theophanos the Cretan, first half of the 16th century"
+      },
+      "icon8": {
+        "title": "St. Martin",
+        "dimensions": "19 × 12.5 cm",
+        "description": "After a detail of a painting by Hans Memling (Diptych of Maarten van Nieuwenhove), 1487, Brugge, Hospitaalmuseum"
+      }
+    }
+  }
+}
