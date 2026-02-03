@@ -21,6 +21,20 @@
       'other_icons.html': 'other_icons'
     };
 
+    // Breadcrumb keys for article pages
+    const articlePageBreadcrumbKeys = {
+      'introduction.html': 'introduction',
+      'byzantinemusic.html': 'byzantinemusic',
+      'officium.html': 'officium',
+      'gregorian.html': 'gregorian',
+      'latinhymn.html': 'latinhymn',
+      'gruuthuse.html': 'gruuthuse',
+      'genevanpsalm.html': 'genevanpsalm',
+      'reformation.html': 'reformation',
+      'frenchbarok.html': 'frenchbarok',
+      '18century.html': '18century'
+    };
+
     function isActive(page) {
       if (currentPage === page) return true;
       if (page === 'articles.html' && articlePages.includes(currentPage)) return true;
@@ -32,6 +46,10 @@
       if (iconPages.includes(currentPage)) {
         const breadcrumbKey = iconPageBreadcrumbKeys[currentPage];
         return `<nav class="breadcrumbs"><a href="icons.html" data-i18n="breadcrumbs.icons">${t.breadcrumbs.icons}</a><span>›</span><span data-i18n="breadcrumbs.${breadcrumbKey}">${t.breadcrumbs[breadcrumbKey]}</span></nav>`;
+      }
+      if (articlePages.includes(currentPage)) {
+        const breadcrumbKey = articlePageBreadcrumbKeys[currentPage];
+        return `<nav class="breadcrumbs"><a href="articles.html" data-i18n="breadcrumbs.articles">${t.breadcrumbs.articles}</a><span>›</span><span data-i18n="breadcrumbs.${breadcrumbKey}">${t.breadcrumbs[breadcrumbKey]}</span></nav>`;
       }
       return '';
     }

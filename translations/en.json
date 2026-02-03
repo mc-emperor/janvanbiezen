@@ -13,7 +13,18 @@
     "deesis_icons": "Icons of the Deesis",
     "despotic_icons": "Despotic Icons",
     "dodekaorton_icons": "Icons of the Dodekaorton",
-    "other_icons": "Other Icons"
+    "other_icons": "Other Icons",
+    "articles": "Articles",
+    "introduction": "Introduction",
+    "byzantinemusic": "Byzantine hymns",
+    "officium": "Office antiphons",
+    "gregorian": "Gregorian Chant",
+    "latinhymn": "Latin hymns",
+    "gruuthuse": "Gruuthuse manuscript",
+    "genevanpsalm": "Genevan psalms",
+    "reformation": "Hymns of the Reformation",
+    "frenchbarok": "French Baroque dances",
+    "18century": "Bach's organ works"
   },
   "ui": {
     "backToTop": "Back to top",
@@ -114,7 +125,8 @@
       "editionsTitle": "Editions"
     },
     "contact": {
-      "intro": "For questions or comments about the articles and research of Jan van Biezen, please get in touch:"
+      "intro": "For questions or comments about the articles and research of Jan van Biezen, please get in touch:",
+      "deceased": "Jan van Biezen passed away on 24 July 2021."
     },
     "404": {
       "message": "The page you are looking for does not exist or has been moved.",

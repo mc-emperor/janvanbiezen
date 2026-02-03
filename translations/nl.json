@@ -13,7 +13,18 @@
     "deesis_icons": "Iconen van de Deësis",
     "despotic_icons": "Despotische Iconen",
     "dodekaorton_icons": "Iconen van het Dodekaorton",
-    "other_icons": "Overige Iconen"
+    "other_icons": "Overige Iconen",
+    "articles": "Artikelen",
+    "introduction": "Inleiding",
+    "byzantinemusic": "Byzantijnse hymnen",
+    "officium": "Officiumantifonen",
+    "gregorian": "Gregoriaans",
+    "latinhymn": "Latijnse hymnen",
+    "gruuthuse": "Gruuthuse-handschrift",
+    "genevanpsalm": "Geneefse psalmen",
+    "reformation": "Reformatorische kerkliederen",
+    "frenchbarok": "Franse barokdansen",
+    "18century": "Bachs orgelwerken"
   },
   "ui": {
     "backToTop": "Terug naar boven",
@@ -114,7 +125,8 @@
       "editionsTitle": "Edities"
     },
     "contact": {
-      "intro": "Voor vragen of opmerkingen over de artikelen en het onderzoek van Jan van Biezen kunt u contact opnemen:"
+      "intro": "Voor vragen of opmerkingen over de artikelen en het onderzoek van Jan van Biezen kunt u contact opnemen:",
+      "deceased": "Jan van Biezen is op 24 juli 2021 overleden."
     },
     "404": {
       "message": "De pagina die u zoekt bestaat niet of is verplaatst.",
